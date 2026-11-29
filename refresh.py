@@ -34,7 +34,8 @@ so "git show 27.2.0+27B52:release.json" shows the release and "git log
 27.2.0+27B52" shows how it changed. Each version belongs to one build. A
 version, once tagged, stays tagged, so versions that people pinned keep
 working, unless the sources give it to another build: then the newer build
-wins, and the old tag is deleted.
+wins, and the old tag is deleted. A release that can't be downloaded isn't
+kept, and loses its tags.
 """
 
 import argparse
@@ -100,6 +101,11 @@ FIELDS = ['versions', 'build', 'date', 'sources', 'requires_macos', 'download', 
 
 # Releases before this are not tracked.
 FIRST_VERSION = '8.0'
+
+# A release that can't be downloaded is dropped, unless it came out in the
+# last few days: Apple's feed names a release before the sources that have
+# its download.
+DAYS_WITHOUT_DOWNLOAD = 7
 
 ROOT = Path(__file__).resolve().parent
 SOURCES = ROOT / 'sources'
@@ -618,12 +624,21 @@ def refresh_manifest():
             release = read_json(path)
             releases[path.stem] = release | {'versions': [renamed(version) for version in release['versions']]}
 
+    changed = 0
+    downloads_due = (datetime.date.today() - datetime.timedelta(days=DAYS_WITHOUT_DOWNLOAD)).isoformat()
+    for build, release in list(releases.items()):
+        if not release.get('download', {}).get('url') and release.get('date', '') < downloads_due:
+            del releases[build]
+            path = RELEASES / ('%s.json' % build)
+            if path.exists():
+                path.unlink()
+                changed += 1
+
     owner = version_owners(releases.values())
     runtimes = snapshots['apple-downloadables-index'].get('simulators', [])
     notes = {page['version']: page['url'] for page in snapshots['apple-release-notes'].get('release_notes', [])}
 
     tagged = tagged_versions()
-    changed = 0
     for build, release in releases.items():
         path = RELEASES / ('%s.json' % build)
         existing = read_json(path) or {}

@@ -1542,36 +1542,6 @@
     "url": "https://download.developer.apple.com/Developer_Tools/Xcode_9/Xcode_9.xip"
   },
   {
-    "version": "9.0.0-beta.6",
-    "build": "9M214v",
-    "date": "2017-08-21"
-  },
-  {
-    "version": "9.0.0-beta.5",
-    "build": "9M202q",
-    "date": "2017-08-07"
-  },
-  {
-    "version": "9.0.0-beta.4",
-    "build": "9M189t",
-    "date": "2017-07-24"
-  },
-  {
-    "version": "9.0.0-beta.3",
-    "build": "9M174d",
-    "date": "2017-07-10"
-  },
-  {
-    "version": "9.0.0-beta.2",
-    "build": "9M137d",
-    "date": "2017-06-21"
-  },
-  {
-    "version": "9.0.0-beta",
-    "build": "9M136h",
-    "date": "2017-06-05"
-  },
-  {
     "version": "8.3.3",
     "build": "8E3004b",
     "date": "2017-06-05",
@@ -1596,31 +1566,6 @@
     "url": "https://download.developer.apple.com/Developer_Tools/Xcode_8.3/Xcode_8.3.xip"
   },
   {
-    "version": "8.3.0-beta.5",
-    "build": "8E160",
-    "date": "2017-03-21"
-  },
-  {
-    "version": "8.3.0-beta.4",
-    "build": "8W143q",
-    "date": "2017-03-08"
-  },
-  {
-    "version": "8.3.0-beta.3",
-    "build": "8W132p",
-    "date": "2017-02-20"
-  },
-  {
-    "version": "8.3.0-beta.2",
-    "build": "8W120l",
-    "date": "2017-02-06"
-  },
-  {
-    "version": "8.3.0-beta",
-    "build": "8W109m",
-    "date": "2017-01-24"
-  },
-  {
     "version": "8.2.1",
     "build": "8C1002",
     "date": "2016-12-19",
@@ -1633,40 +1578,10 @@
     "url": "https://download.developer.apple.com/Developer_Tools/Xcode_8.2/Xcode_8.2.xip"
   },
   {
-    "version": "8.2.0-beta.2",
-    "build": "8C30a",
-    "date": "2016-11-14"
-  },
-  {
-    "version": "8.2.0-beta",
-    "build": "8C23",
-    "date": "2016-10-31"
-  },
-  {
     "version": "8.1.0",
     "build": "8B62",
     "date": "2016-10-27",
     "url": "https://download.developer.apple.com/Developer_Tools/Xcode_8.1/Xcode_8.1.xip"
-  },
-  {
-    "version": "8.1.0-gm-seed",
-    "build": "8T61a",
-    "date": "2016-10-24"
-  },
-  {
-    "version": "8.1.0-beta.3",
-    "build": "8T47",
-    "date": "2016-10-10"
-  },
-  {
-    "version": "8.1.0-beta.2",
-    "build": "8T46g",
-    "date": "2016-10-04"
-  },
-  {
-    "version": "8.1.0-beta",
-    "build": "8T29o",
-    "date": "2016-09-21"
   },
   {
     "version": "8.0.0",
@@ -1679,35 +1594,5 @@
     "build": "8A218a",
     "date": "2016-09-13",
     "url": "https://download.developer.apple.com/Developer_Tools/Xcode_8/Xcode_8.xip"
-  },
-  {
-    "version": "8.0.0-beta.6",
-    "build": "8S201h",
-    "date": "2016-08-15"
-  },
-  {
-    "version": "8.0.0-beta.5",
-    "build": "8S193k",
-    "date": "2016-08-09"
-  },
-  {
-    "version": "8.0.0-beta.4",
-    "build": "8S188o",
-    "date": "2016-08-01"
-  },
-  {
-    "version": "8.0.0-beta.3",
-    "build": "8S174q",
-    "date": "2016-07-18"
-  },
-  {
-    "version": "8.0.0-beta.2",
-    "build": "8S162m",
-    "date": "2016-07-05"
-  },
-  {
-    "version": "8.0.0-beta",
-    "build": "8S128d",
-    "date": "2016-06-13"
   }
 ]
