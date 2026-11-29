@@ -34,8 +34,8 @@ so "git show 27.2.0+27B52:release.json" shows the release and "git log
 27.2.0+27B52" shows how it changed. Each version belongs to one build. A
 version, once tagged, stays tagged, so versions that people pinned keep
 working, unless the sources give it to another build: then the newer build
-wins, and the old tag is deleted. A release that can't be downloaded isn't
-kept, and loses its tags.
+wins, and the old tag is deleted. A release from before 2017, or one that
+can't be downloaded, isn't kept, and loses its tags.
 """
 
 import argparse
@@ -101,6 +101,10 @@ FIELDS = ['versions', 'build', 'date', 'sources', 'requires_macos', 'download', 
 
 # Releases before this are not tracked.
 FIRST_VERSION = '8.0'
+
+# Releases from before this date are dropped, except the betas and release
+# candidates of a version released on or after it.
+FIRST_DATE = '2017-01-01'
 
 # A release that can't be downloaded is dropped, unless it came out in the
 # last few days: Apple's feed names a release before the sources that have
@@ -626,8 +630,16 @@ def refresh_manifest():
 
     changed = 0
     downloads_due = (datetime.date.today() - datetime.timedelta(days=DAYS_WITHOUT_DOWNLOAD)).isoformat()
+    released = defaultdict(str)
+    for release in releases.values():
+        for version in release['versions']:
+            if '-' not in version:
+                released[version] = max(released[version], release.get('date', ''))
     for build, release in list(releases.items()):
-        if not release.get('download', {}).get('url') and release.get('date', '') < downloads_due:
+        recent = release.get('date', '') >= FIRST_DATE or any(
+            released[version.partition('-')[0]] >= FIRST_DATE for version in release['versions'])
+        downloadable = release.get('download', {}).get('url') or release.get('date', '') >= downloads_due
+        if not (recent and downloadable):
             del releases[build]
             path = RELEASES / ('%s.json' % build)
             if path.exists():
