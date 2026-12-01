@@ -6,6 +6,7 @@
   "date": "2026-08-24",
   "sources": [
     "apple-developer-downloads",
+    "apple-releases-feed",
     "apple-downloadables-index",
     "xcodereleases"
   ],
