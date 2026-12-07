@@ -449,6 +449,15 @@
       }
     },
     {
+      "build": "27C47",
+      "components": {
+        "metalToolchain": {
+          "build": "27C47",
+          "size": 838923776
+        }
+      }
+    },
+    {
       "build": "27C5020n",
       "components": {
         "metalToolchain": {
@@ -3093,6 +3102,28 @@
       ]
     },
     {
+      "platform": "iOS",
+      "version": "27.3",
+      "build": "24C64",
+      "name": "iOS 27.3 Release Candidate Simulator Runtime",
+      "beta": false,
+      "downloads": [
+        {
+          "architectures": [
+            "arm64"
+          ],
+          "size": 8992677376
+        }
+      ],
+      "sdks": [
+        {
+          "version": "27.3",
+          "build": "24C60",
+          "preferred": false
+        }
+      ]
+    },
+    {
       "platform": "tvOS",
       "build": "20J5299n",
       "sdks": [
@@ -5069,6 +5100,28 @@
     {
       "platform": "tvOS",
       "version": "27.3",
+      "build": "24K310",
+      "name": "tvOS 27.3 Release Candidate Simulator Runtime",
+      "beta": false,
+      "downloads": [
+        {
+          "architectures": [
+            "arm64"
+          ],
+          "size": 3892372480
+        }
+      ],
+      "sdks": [
+        {
+          "version": "27.3",
+          "build": "24K308",
+          "preferred": false
+        }
+      ]
+    },
+    {
+      "platform": "tvOS",
+      "version": "27.3",
       "build": "24K5286g",
       "name": "tvOS 27.3 beta Simulator Runtime",
       "beta": true,
@@ -6652,6 +6705,28 @@
         {
           "version": "27.2",
           "build": "24N5112a",
+          "preferred": false
+        }
+      ]
+    },
+    {
+      "platform": "visionOS",
+      "version": "27.3",
+      "build": "24N310",
+      "name": "visionOS 27.3 Release Candidate Simulator Runtime",
+      "beta": false,
+      "downloads": [
+        {
+          "architectures": [
+            "arm64"
+          ],
+          "size": 7717603840
+        }
+      ],
+      "sdks": [
+        {
+          "version": "27.3",
+          "build": "24N308",
           "preferred": false
         }
       ]
@@ -8662,6 +8737,28 @@
         {
           "version": "27.2",
           "build": "24S5110a",
+          "preferred": false
+        }
+      ]
+    },
+    {
+      "platform": "watchOS",
+      "version": "27.3",
+      "build": "24S308",
+      "name": "watchOS 27.3 Release Candidate Simulator Runtime",
+      "beta": false,
+      "downloads": [
+        {
+          "architectures": [
+            "arm64"
+          ],
+          "size": 3959482880
+        }
+      ],
+      "sdks": [
+        {
+          "version": "27.3",
+          "build": "24S306",
           "preferred": false
         }
       ]
