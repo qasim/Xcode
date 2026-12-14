@@ -1,9 +1,10 @@
 {
   "versions": [
-    "27.3.0-rc"
+    "27.3.0-rc",
+    "27.3.0"
   ],
   "build": "27C47",
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "sources": [
     "apple-releases-feed",
     "apple-downloadables-index",
@@ -11,7 +12,7 @@
   ],
   "requires_macos": "26.6",
   "download": {
-    "url": "https://download.developer.apple.com/Developer_Tools/Xcode_27.3_Release_Candidate/Xcode_27.3_Release_Candidate.xip",
+    "url": "https://download.developer.apple.com/Developer_Tools/Xcode_27.3/Xcode_27.3.xip",
     "architectures": [
       "arm64"
     ]
@@ -48,7 +49,7 @@
       "platform": "iOS",
       "version": "27.3",
       "build": "24C64",
-      "name": "iOS 27.3 Release Candidate Simulator Runtime",
+      "name": "iOS 27.3 Simulator Runtime",
       "beta": false,
       "downloads": [
         {
@@ -63,7 +64,7 @@
       "platform": "tvOS",
       "version": "27.3",
       "build": "24K310",
-      "name": "tvOS 27.3 Release Candidate Simulator Runtime",
+      "name": "tvOS 27.3 Simulator Runtime",
       "beta": false,
       "downloads": [
         {
@@ -78,7 +79,7 @@
       "platform": "visionOS",
       "version": "27.3",
       "build": "24N310",
-      "name": "visionOS 27.3 Release Candidate Simulator Runtime",
+      "name": "visionOS 27.3 Simulator Runtime",
       "beta": false,
       "downloads": [
         {
@@ -93,7 +94,7 @@
       "platform": "watchOS",
       "version": "27.3",
       "build": "24S308",
-      "name": "watchOS 27.3 Release Candidate Simulator Runtime",
+      "name": "watchOS 27.3 Simulator Runtime",
       "beta": false,
       "downloads": [
         {
