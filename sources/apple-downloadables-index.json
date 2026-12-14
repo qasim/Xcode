@@ -3105,7 +3105,7 @@
       "platform": "iOS",
       "version": "27.3",
       "build": "24C64",
-      "name": "iOS 27.3 Release Candidate Simulator Runtime",
+      "name": "iOS 27.3 Simulator Runtime",
       "beta": false,
       "downloads": [
         {
@@ -5101,7 +5101,7 @@
       "platform": "tvOS",
       "version": "27.3",
       "build": "24K310",
-      "name": "tvOS 27.3 Release Candidate Simulator Runtime",
+      "name": "tvOS 27.3 Simulator Runtime",
       "beta": false,
       "downloads": [
         {
@@ -6713,7 +6713,7 @@
       "platform": "visionOS",
       "version": "27.3",
       "build": "24N310",
-      "name": "visionOS 27.3 Release Candidate Simulator Runtime",
+      "name": "visionOS 27.3 Simulator Runtime",
       "beta": false,
       "downloads": [
         {
@@ -8745,7 +8745,7 @@
       "platform": "watchOS",
       "version": "27.3",
       "build": "24S308",
-      "name": "watchOS 27.3 Release Candidate Simulator Runtime",
+      "name": "watchOS 27.3 Simulator Runtime",
       "beta": false,
       "downloads": [
         {
